@@ -1,4 +1,5 @@
 -- Saquon Barkley 2024 Rushing Stats
+--Need to fix Carries and Runs over 20 yards
 SELECT
 	SUM(rushing_yards) AS YDS,
 	SUM(fumble) AS FUM,
@@ -9,4 +10,4 @@ SELECT
 	SUM(rush_touchdown) AS TD,
 	COUNT(rush_attempt) AS CAR
 FROM eagles_plays
-WHERE rusher_player_name LIKE '%Barkley%';
+WHERE rusher_player_name LIKE '%Barkley%' and season_type = 'REG';
